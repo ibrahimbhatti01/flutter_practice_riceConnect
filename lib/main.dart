@@ -164,6 +164,7 @@ class _MyAppState extends State<MyApp> {
             setState(() {
               selectedIndex = index;
               print(index);
+              print(index);
             });
           },
           items: [
