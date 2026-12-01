@@ -142,6 +142,19 @@ class _MyAppState extends State<MyApp> {
   int selectedIndex = 0; //0 = HomePge, 1 = PracticePage
   final List<Widget> pages = [HomePage(), PracticePage()];
   @override
+  void initState() {
+    // TODO: implement initState
+  }
+  @override
+  void didChangeDependencies() {
+    // TODO: implement didChangeDependencies
+  }
+
+  @override
+  void dispose() {
+    // TODO: implement dispose
+  }
+  @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: true,
